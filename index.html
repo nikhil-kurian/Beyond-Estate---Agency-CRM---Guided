@@ -7,21 +7,21 @@
 <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
 <div id="s0" class="screen active">
   <div class="lc-wrap">
     <div class="lc-left">
-      <div class="lc-badge"><span>🏢 THINK BEYOND · UAE + KSA BROKER AGENCY CRM</span></div>
+      <div style="margin-bottom:14px"><img src="assets/thinkbeyond_logo.svg" alt="Think Beyond" style="height:34px;width:auto"></div>
+      <div class="lc-badge"><span>UAE + KSA REAL ESTATE BROKER CRM</span></div>
       <div class="lc-title">Lead to Contract<br>to <span>Customer.</span></div>
-      <div class="lc-sub">An improved Salesforce-style guided demo for Middle East real estate brokerages. This version fixes the cropped horizontal layouts, adds guided tour journeys, richer Salesforce-valid broker fields, more dashboards, and inventory search with property images.</div>
+      <div class="lc-sub">A polished Salesforce demonstration for real estate brokerages in the UAE and KSA, covering acquisition, sales, registration, handover, service and analytics.</div>
       <div class="process-flow">
-        <div class="pf-item"><div class="pf-dot">🎯</div><div class="pf-text"><strong>Capture & Qualify</strong> — multi-source leads, AI scoring, routing and broker SLAs</div></div>
+        <div class="pf-item"><div class="pf-dot">🎯</div><div class="pf-text"><strong>Capture & Qualify</strong> — multi-source leads, scoring and routing</div></div>
         <div class="pf-line"></div>
-        <div class="pf-item"><div class="pf-dot">🏠</div><div class="pf-text"><strong>Match & View</strong> — shortlist, media-rich inventory, schedule viewing, feedback</div></div>
+        <div class="pf-item"><div class="pf-dot">🏠</div><div class="pf-text"><strong>Match & View</strong> — shortlist, schedule viewing, feedback and next-best unit</div></div>
         <div class="pf-line"></div>
-        <div class="pf-item"><div class="pf-dot">💼</div><div class="pf-text"><strong>Offer & Contract</strong> — Form A/B/F, KYC, approvals, e-sign and registration</div></div>
+        <div class="pf-item"><div class="pf-dot">💼</div><div class="pf-text"><strong>Offer & Contract</strong> — Form A/B/F, KYC, approvals and signing</div></div>
         <div class="pf-line"></div>
-        <div class="pf-item"><div class="pf-dot">📊</div><div class="pf-text"><strong>Operations & Analytics</strong> — pipeline, inventory, commission, collections and branch dashboards</div></div>
+        <div class="pf-item"><div class="pf-dot">📊</div><div class="pf-text"><strong>Operations & Analytics</strong> — pipeline, inventory, collections and branch dashboards</div></div>
         <div class="pf-line"></div>
         <div class="pf-item"><div class="pf-dot">🛠️</div><div class="pf-text"><strong>Service & Retention</strong> — snagging, post-sale support, renewals, referrals</div></div>
       </div>
@@ -66,13 +66,12 @@
         </div>
         <button class="lc-cta" onclick="startDemo()">Start Demo →</button>
       </div>
-      <div class="lc-foot">14 guided steps · improved layout widths · Think Beyond branded</div>
+      <div class="lc-foot">14 guided steps · Think Beyond branded</div>
     </div>
   </div>
 </div>
-
 <nav class="demo-nav" id="demo-nav" style="display:none">
-  <div class="dn-logo"><div class="dn-icon">TB</div><div><div class="dn-name">Think Beyond</div><div class="dn-sub">Broker CRM Demo</div></div></div>
+  <div class="dn-logo"><img src="assets/thinkbeyond_logo.svg" alt="Think Beyond"><div><div class="dn-name">Think Beyond</div><div class="dn-sub">Broker CRM Demo</div></div></div>
   <div class="dn-steps" id="dn-steps"></div>
   <div class="dn-right">
     <button class="dn-btn dn-btn-out" onclick="toggleGuide()">Guide</button>
@@ -80,36 +79,9 @@
     <div class="dn-user"><div class="dn-av" id="dn-av">?</div><span id="dn-user-name">Guest</span></div>
   </div>
 </nav>
-
-<div id="guide-overlay" class="guide-overlay" style="display:none">
-  <div class="guide-card">
-    <div class="guide-step-label" id="guide-step-label">Guided Tour</div>
-    <div class="guide-title" id="guide-title">Welcome</div>
-    <div class="guide-body" id="guide-body">This panel explains what you are seeing and why it matters.</div>
-    <div class="guide-actions">
-      <button class="guide-btn ghost" onclick="toggleGuide(false)">Hide</button>
-      <button class="guide-btn" onclick="nextGuide()">Next</button>
-    </div>
-  </div>
-</div>
-
-<div id="s1" class="screen"></div>
-<div id="s2" class="screen"></div>
-<div id="s3" class="screen"></div>
-<div id="s4" class="screen"></div>
-<div id="s5" class="screen"></div>
-<div id="s6" class="screen"></div>
-<div id="s7" class="screen"></div>
-<div id="s8" class="screen"></div>
-<div id="s9" class="screen"></div>
-<div id="s10" class="screen"></div>
-<div id="s11" class="screen"></div>
-<div id="s12" class="screen"></div>
-<div id="s13" class="screen"></div>
-<div id="s14" class="screen"></div>
-
+<div id="guide-overlay" class="guide-overlay" style="display:none"><div class="guide-card"><div class="guide-step-label" id="guide-step-label">Guided Tour</div><div class="guide-title" id="guide-title">Welcome</div><div class="guide-body" id="guide-body">This panel explains what you are seeing and why it matters.</div><div class="guide-actions"><button class="guide-btn ghost" onclick="toggleGuide(false)">Hide</button><button class="guide-btn" onclick="nextGuide()">Next</button></div></div></div>
+<div id="s1" class="screen"></div><div id="s2" class="screen"></div><div id="s3" class="screen"></div><div id="s4" class="screen"></div><div id="s5" class="screen"></div><div id="s6" class="screen"></div><div id="s7" class="screen"></div><div id="s8" class="screen"></div><div id="s9" class="screen"></div><div id="s10" class="screen"></div><div id="s11" class="screen"></div><div id="s12" class="screen"></div><div id="s13" class="screen"></div><div id="s14" class="screen"></div>
 <div class="toast" id="toast"></div>
-
 <script src="script.js"></script>
 </body>
 </html>

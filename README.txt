@@ -1,19 +1,20 @@
-Think Beyond Guided Tour Demo
+Think Beyond Branded Guided Tour Demo
 
 Files included:
 - index.html
 - styles.css
 - script.js
-- README.txt
+- assets/dubai_marina.svg
+- assets/waterfront_towers.svg
+- assets/downtown_towers.svg
+- assets/thinkbeyond_logo.svg
 
-Key improvements:
-- fixed horizontal cut-off by widening layouts and adding scroll wrappers
-- added guided tour overlay and guided journey mode
-- added more Salesforce-valid fields for Middle East broker use cases
-- added inventory property images in search
-- added multiple Salesforce-style dashboards
-- improved management / broker / post-sale storyline
+Changes made:
+- removed AI-sounding visible copy
+- updated visuals with self-contained Dubai real estate artwork
+- aligned theme to Think Beyond navy and gold palette
+- kept guided tour, richer broker fields, property media and dashboards
 
 How to run:
-1. Keep all files in the same folder.
-2. Open index.html in a browser, or upload the whole folder to GitHub Pages / Netlify / Vercel.
+1. Keep all files and the assets folder together.
+2. Open index.html in a browser or publish the whole folder.
